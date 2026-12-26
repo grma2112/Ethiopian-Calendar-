@@ -1,0 +1,9 @@
+{
+  "name": "ethiopian-calendar-system",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node calendar-tests.mjs && node cultural-data-tests.mjs && node storage-tests.mjs && node date-coverage-tests.mjs && node system-smoke-tests.mjs && node render-guard-tests.mjs && node page-content-tests.mjs"
+  }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b45">
+  <meta name="description" content="A bilingual Ethiopian calendar and cultural information system.">
+  <title>Ethiopian Calendar and Cultural Information System</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">ዘ</div>
+        <div><strong data-i18n="appName">Ethiopian Calendar</strong><small data-i18n="appSubtitle">Culture & time</small></div>
+      </div>
+      <nav id="navigation" aria-label="Main navigation">
+        <button class="nav-link active" data-page="dashboard">▦ <span data-i18n="dashboard">Dashboard</span></button>
+        <button class="nav-link" data-page="calendar">▦ <span data-i18n="calendar">Calendar</span></button>
+        <button class="nav-link" data-page="converter">⇄ <span data-i18n="converter">Date Converter</span></button>
+        <button class="nav-link" data-page="holidays">✦ <span data-i18n="holidays">Holidays</span></button>
+        <button class="nav-link" data-page="events">▣ <span data-i18n="events">My Events</span></button>
+        <button class="nav-link" data-page="time">◴ <span data-i18n="time">Ethiopian Time</span></button>
+        <button class="nav-link" data-page="settings">⚙ <span data-i18n="settings">Settings</span></button>
+      </nav>
+      <div class="sidebar-foot">Version 1.1 · Offline-first</div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+        <div><p class="eyebrow" data-i18n="workspace">PERSONAL WORKSPACE</p><h1 id="pageTitle">Dashboard</h1></div>
+        <div class="top-actions">
+          <select id="quickLanguage" aria-label="Language"><option value="en">English</option><option value="am">አማርኛ</option></select>
+          <button class="icon-button" id="themeToggle" aria-label="Toggle theme">☾</button>
+        </div>
+      </header>
+      <div id="appContent" class="content" aria-live="polite"></div>
+      <footer class="footer">Ethiopian Calendar and Cultural Information System <span>·</span> Built with HTML, CSS and JavaScript</footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

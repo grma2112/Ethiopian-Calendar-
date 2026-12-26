@@ -1,0 +1,1 @@
+export function parsePositiveInt(value){if(!/^\d+$/.test(String(value)))return null;const n=Number(value);return Number.isSafeInteger(n)&&n>0?n:null;}

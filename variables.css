@@ -1,0 +1,10 @@
+:root{
+ --green:#176b45;--green-dark:#104d33;--gold:#d6a640;--cream:#f8f5ed;--paper:#fffefa;
+ --ink:#242b28;--muted:#718078;--line:#e6e9e2;--soft:#edf4ee;--danger:#b84a42;
+ --shadow:0 12px 35px rgba(25,55,38,.07);--radius:18px;
+}
+[data-theme="dark"]{
+ --cream:#151d19;--paper:#202b25;--ink:#edf3ee;--muted:#a7b5ac;--line:#35443b;
+ --soft:#26382e;--shadow:0 12px 35px rgba(0,0,0,.18);
+}
+*{box-sizing:border-box}

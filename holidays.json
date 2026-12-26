@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "notice": "Starter observances only. Dates and official public-holiday status must be checked against authoritative Ethiopian government and church publications before release.",
+  "observances": [
+    {
+      "nameEn": "Enkutatash (Ethiopian New Year)",
+      "nameAm": "እንቁጣጣሽ",
+      "ethiopianMonth": 1,
+      "ethiopianDay": 1,
+      "kind": "Fixed date",
+      "verification": "Confirm official public-holiday status and annual observance before publication.",
+      "status": "needs-source-review",
+      "sourceName": null,
+      "sourceUrl": null,
+      "lastReviewed": null,
+      "scope": "religious-and-cultural-observance"
+    },
+    {
+      "nameEn": "Meskel (Finding of the True Cross)",
+      "nameAm": "መስቀል",
+      "ethiopianMonth": 1,
+      "ethiopianDay": 17,
+      "kind": "Fixed date",
+      "verification": "Religious observance; verify annual public-holiday status.",
+      "status": "needs-source-review",
+      "sourceName": null,
+      "sourceUrl": null,
+      "lastReviewed": null,
+      "scope": "religious-and-cultural-observance"
+    },
+    {
+      "nameEn": "Genna (Ethiopian Christmas)",
+      "nameAm": "ገና",
+      "ethiopianMonth": 4,
+      "ethiopianDay": 29,
+      "kind": "Fixed date",
+      "verification": "Religious observance; verify official source.",
+      "status": "needs-source-review",
+      "sourceName": null,
+      "sourceUrl": null,
+      "lastReviewed": null,
+      "scope": "religious-and-cultural-observance"
+    },
+    {
+      "nameEn": "Timkat (Epiphany)",
+      "nameAm": "ጥምቀት",
+      "ethiopianMonth": 5,
+      "ethiopianDay": 11,
+      "kind": "Fixed date",
+      "verification": "Religious observance; verify official source.",
+      "status": "needs-source-review",
+      "sourceName": null,
+      "sourceUrl": null,
+      "lastReviewed": null,
+      "scope": "religious-and-cultural-observance"
+    }
+  ]
+}
